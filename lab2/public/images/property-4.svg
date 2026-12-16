@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ілюстрація нерухомості 4">
+<rect width="800" height="600" fill="#e2e6ee"/>
+<circle cx="510" cy="110" r="46" fill="#46628f" opacity=".25"/>
+<rect x="0" y="470" width="800" height="130" fill="#1f2a3d" opacity=".12"/>
+<rect x="190" y="250" width="420" height="220" fill="#fff"/>
+<polygon points="170,250 400,130 630,250" fill="#46628f"/>
+<rect x="240" y="330" width="90" height="90" fill="#1f2a3d" opacity=".85"/>
+<rect x="470" y="330" width="90" height="90" fill="#1f2a3d" opacity=".85"/>
+<rect x="365" y="390" width="70" height="80" fill="#46628f"/>
+<rect x="80" y="420" width="12" height="60" fill="#1f2a3d"/><circle cx="86" cy="410" r="38" fill="#46628f" opacity=".6"/>
+</svg>
